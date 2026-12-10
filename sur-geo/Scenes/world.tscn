@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://evab10l03aap"]
 
 [ext_resource type="PackedScene" uid="uid://di5dt4it5cexf" path="res://Scenes/Player.tscn" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://bcart2frqvu4n" path="res://Assets/Bete_House_003_le_epik.blend" id="2_go701"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -26,9 +27,12 @@ transform = Transform3D(-0.98061466, -0.19590998, 0.0037616617, 0, 0.019197432, 
 shadow_enabled = true
 
 [node name="Floor" type="CSGMesh3D" parent="." unique_id=1189656655]
-transform = Transform3D(4.1638255, 0, -4.1275396, 0, 0.026651202, 0, 4.3095703, 0, 3.9879515, 0, 0, 0)
+transform = Transform3D(4.1638255, 0, -4.1275396, 0, 0.026651202, 0, 4.30957, 0, 3.987951, 0, 0, 0)
 use_collision = true
 mesh = SubResource("BoxMesh_o52iw")
 
 [node name="Node3D" parent="." unique_id=971739033 instance=ExtResource("1_a02cp")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.9227463, 0)
+
+[node name="Bete_House_003_le_epik" parent="." unique_id=568882568 instance=ExtResource("2_go701")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -4.16236, 4.7683716e-07, -6.6755114)
