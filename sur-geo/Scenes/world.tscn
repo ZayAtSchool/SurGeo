@@ -17,6 +17,8 @@ glow_enabled = true
 
 [sub_resource type="BoxMesh" id="BoxMesh_o52iw"]
 
+[sub_resource type="PlaceholderMesh" id="PlaceholderMesh_o52iw"]
+
 [node name="World" type="Node3D" unique_id=1617726200]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1795571477]
@@ -33,6 +35,18 @@ mesh = SubResource("BoxMesh_o52iw")
 
 [node name="Node3D" parent="." unique_id=971739033 instance=ExtResource("1_a02cp")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.9227463, 0)
+
+[node name="Camera_Pivot" type="Node3D" parent="Node3D" unique_id=2055455615]
+transform = Transform3D(1.9999999, 0, 0, 0, 2, 0, 0, 0, 1.9999999, 0, 0.1545074, 0)
+
+[node name="Origin" type="MeshInstance3D" parent="Node3D/Camera_Pivot" unique_id=1931126554]
+mesh = SubResource("PlaceholderMesh_o52iw")
+
+[node name="SkyCamera" type="Camera3D" parent="Node3D/Camera_Pivot" unique_id=826243420]
+transform = Transform3D(1.0000001, 0, 0, 0, 0.7071067, 0.70710677, 0, -0.7071067, 0.70710677, 0, 75, 75)
+projection = 1
+size = 6.588
+near = 0.003
 
 [node name="Bete_House_003_le_epik" parent="." unique_id=568882568 instance=ExtResource("2_go701")]
 transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -4.16236, 4.7683716e-07, -6.6755114)

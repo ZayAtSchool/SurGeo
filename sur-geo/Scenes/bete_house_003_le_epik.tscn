@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dstunjhfo4q85"]
+
+[ext_resource type="PackedScene" uid="uid://bcart2frqvu4n" path="res://Assets/Bete_House_003_le_epik.blend" id="1_70bem"]
+
+[node name="Bete_House_003_le_epik" unique_id=568882568 instance=ExtResource("1_70bem")]

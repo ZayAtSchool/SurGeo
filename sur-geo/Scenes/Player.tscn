@@ -29,7 +29,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		velocity.z = move_toward(velocity.z, 0, SPEED)
-	$\".\".rotation.y = lerp_angle($\".\".rotation.y,atan2(-last_direction.x, -last_direction.z), delta * rotation_speed)
+	
 
 
 	move_and_slide()
@@ -45,6 +45,7 @@ func _physics_process(delta: float) -> void:
 size = Vector3(1, 0.21728516, 0.47265625)
 
 [node name="Node3D" type="CharacterBody3D" unique_id=971739033]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 0, 0)
 script = SubResource("GDScript_qbkls")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1490611479]
@@ -56,9 +57,3 @@ mesh = SubResource("CapsuleMesh_etc43")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=938545939]
 transform = Transform3D(0.5165692, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4799173, -0.30631238)
 mesh = SubResource("BoxMesh_o52iw")
-
-[node name="Camera3D2" type="Camera3D" parent="." unique_id=1655465438]
-transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 0, 3.9935966, 3.8256185)
-projection = 1
-size = 6.263
-near = 0.001
